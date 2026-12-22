@@ -1,0 +1,17 @@
+bf4f19ec5112b0aa4ba81a441920ae89c23990cbda5d1a7078ce9f5d362da873  Extremal625.lean
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'A006625.mem_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006625.cap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006625.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006625.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006625.five_count' depends on axioms: [propext]
+'A006625.positive' depends on axioms: [propext]
+'A006625.six_empty' depends on axioms: [propext]
+'A006625.lower' depends on axioms: [propext]
+'A006625.order625' does not depend on any axioms
+'A006625.sizes625' does not depend on any axioms
+'A006625.listed625' depends on axioms: [propext]
+'A006625.base625' depends on axioms: [propext]
+'A006625.six625' depends on axioms: [propext]
+'A006625.seven625' depends on axioms: [propext]
+replaying Extremal625

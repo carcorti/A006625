@@ -1,0 +1,15 @@
+# Local caches, editor settings and build products
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.env
+*~
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/*.synctex.gz
+*.olean
+*.ilean
+.lake/

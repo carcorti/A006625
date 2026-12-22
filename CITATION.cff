@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying article and specify the software version. Release date and DOI are provisional."
+type: software
+title: "A006625: Rectangular Zarankiewicz thresholds, extremal matrices and verification programs"
+authors:
+  - family-names: Corti
+    given-names: Carlo
+    email: carlo.corti@outlook.com
+abstract: "Search programs, witnesses, execution records and selected Lean proofs for the 14 by 16 Zarankiewicz threshold and the uniqueness of the extremal 14 by 15 matrix."
+keywords:
+  - A006625
+  - Zarankiewicz problem
+  - extremal combinatorics
+  - exhaustive search
+  - Lean
+license: MIT
+version: v1.0
+date-released: 2026-12-22
+repository-code: "https://github.com/carcorti/A006625"
+doi: "10.5281/zenodo.xxxxxxxx"
+url: "https://doi.org/10.5281/zenodo.xxxxxxxx"
+preferred-citation:
+  type: article
+  title: "Uniqueness on 14 by 15 and the Zarankiewicz number z(14,16;3,4)"
+  authors:
+    - family-names: Corti
+      given-names: Carlo
+      email: carlo.corti@outlook.com
+  year: 2026
+  doi: "10.5281/zenodo.xxxxxxxx"
+  url: "https://doi.org/10.5281/zenodo.xxxxxxxx"
