@@ -8,7 +8,7 @@ matrix with n rows and n+2 columns. Positions need not be consecutive. The
 largest avoiding weight is one less than the threshold.
 
 **At n = 14 the maximum is 127 and the threshold is 128.** The
-[article](paper/A006625_v3.tex) also proves uniqueness of the extremal
+[article (PDF)](paper/A006625.pdf) also proves uniqueness of the extremal
 14 by 15 matrix up to row and column permutations. Its three maximum
 column extensions are equivalent. A different extremal 14 by 16 example
 contains no such base.
@@ -141,23 +141,25 @@ displayed matrices, the extension counts for the base and the finite
 cycle representative. The searches, orbit and group arguments are outside
 the formalization.
 
-The monolithic TeX source includes its bibliography. Use pdfLaTeX with
+The monolithic [TeX source](paper/A006625.tex) includes its bibliography. Use pdfLaTeX with
 T1 fonts, Latin Modern, geometry, AMS packages, booktabs, microtype and
-hyperref. To check typesetting and references without producing a PDF, run
+hyperref. To rebuild the PDF in a temporary directory, run
 from the repository root.
 
 ~~~sh
 set -eu
 out=$(mktemp -d)
 for pass in 1 2 3; do
-    pdflatex -draftmode -interaction=nonstopmode -halt-on-error \
-        -output-directory="$out" paper/A006625_v3.tex
+    pdflatex -interaction=nonstopmode -halt-on-error \
+        -output-directory="$out" paper/A006625.tex
 done
+printf 'PDF in %s/A006625.pdf\n' "$out"
 ~~~
 
 ## Citation and license
 
-See [CITATION.cff](CITATION.cff) and the [MIT license](LICENSE).
-The intended software version v1.0, date and archive identifier are provisional.
-The suffix v3 identifies the manuscript revision.
-The article cites the original sources of prior results and constructions.
+Carlo Corti, *Uniqueness on 14 by 15 and the Zarankiewicz number z(14,16;3,4)* (2026).
+The [Zenodo concept DOI](https://doi.org/10.5281/zenodo.25530504) covers all releases.
+For reproducibility, specify [v1.0.1](https://github.com/carcorti/A006625/tree/v1.0.1)
+(22 December 2026) when citing this package. See [CITATION.cff](CITATION.cff)
+and the [MIT license](LICENSE).

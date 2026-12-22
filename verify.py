@@ -81,7 +81,7 @@ def data():
 
 
 def matrices(w):
-    tex = (ROOT/'paper/A006625_v3.tex').read_text('utf-8')
+    tex = (ROOT/'paper/A006625.tex').read_text('utf-8')
     rows = re.findall(r'^(\d+) & \\texttt\{([01]{16})\} & \\texttt\{([01]{15})\}', tex, re.M)
     require([int(i) for i,_,_ in rows] == list(range(14)) and
             [x for _,x,_ in rows] == w, 'printed witness')

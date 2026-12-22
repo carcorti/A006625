@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying article and specify the software version. Release date and DOI are provisional."
+message: "Please cite the accompanying article and specify the software version. The Zenodo DOI covers all releases."
 type: software
 title: "A006625: Rectangular Zarankiewicz thresholds, extremal matrices and verification programs"
 authors:
@@ -14,11 +14,11 @@ keywords:
   - exhaustive search
   - Lean
 license: MIT
-version: v1.0
+version: v1.0.1
 date-released: 2026-12-22
 repository-code: "https://github.com/carcorti/A006625"
-doi: "10.5281/zenodo.xxxxxxxx"
-url: "https://doi.org/10.5281/zenodo.xxxxxxxx"
+doi: "10.5281/zenodo.25530504"
+url: "https://doi.org/10.5281/zenodo.25530504"
 preferred-citation:
   type: article
   title: "Uniqueness on 14 by 15 and the Zarankiewicz number z(14,16;3,4)"
@@ -27,5 +27,5 @@ preferred-citation:
       given-names: Carlo
       email: carlo.corti@outlook.com
   year: 2026
-  doi: "10.5281/zenodo.xxxxxxxx"
-  url: "https://doi.org/10.5281/zenodo.xxxxxxxx"
+  doi: "10.5281/zenodo.25530504"
+  url: "https://doi.org/10.5281/zenodo.25530504"
